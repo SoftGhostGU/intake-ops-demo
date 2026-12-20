@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: local-synthetic-only
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 2s
+      retries: 20
+  cache:
+    image: valkey/valkey:7.2-alpine
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 2s
+      retries: 20
+  app:
+    build: .
+    ports: ["127.0.0.1:18765:8000"]
+    environment:
+      DB_PASSWORD: local-synthetic-only
+    depends_on:
+      db:
+        condition: service_healthy
+      cache:
+        condition: service_healthy

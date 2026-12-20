@@ -1,0 +1,321 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    14px "Segoe UI",
+    Arial,
+    sans-serif;
+  background: #f5f7fa;
+  color: #19283d;
+  font-variant-numeric: tabular-nums;
+}
+header,
+section {
+  background: white;
+  border: 1px solid #dfe5ec;
+}
+header {
+  border-width: 0 0 1px;
+}
+main,
+nav {
+  max-width: 1312px;
+  padding: 0 42px;
+  margin: auto;
+}
+nav,
+.brand,
+.heading,
+h2,
+.row,
+.dates,
+.qa {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+nav {
+  min-height: 64px;
+  gap: 24px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.6px;
+  margin-right: 30px;
+}
+.brand i {
+  background: #344bdb;
+  color: white;
+  border-radius: 8px;
+  font: 700 23px/30px Arial;
+  width: 30px;
+  text-align: center;
+}
+nav button {
+  height: 64px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font:
+    600 15px "Segoe UI",
+    Arial;
+  cursor: pointer;
+  color: #64728a;
+}
+nav button:hover,
+.on {
+  color: #344bdb;
+  border-color: #344bdb;
+}
+.dot {
+  margin-left: auto;
+  color: #087563;
+  font-size: 13px;
+}
+nav .ant-select {
+  width: 115px;
+}
+.heading,
+h2,
+.qa {
+  justify-content: space-between;
+}
+.heading {
+  margin: 30px 0 20px;
+}
+h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+h2 {
+  font-size: 18px;
+  letter-spacing: -0.35px;
+  margin: 0 0 14px;
+}
+.row {
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.row > .ant-select {
+  width: 148px;
+}
+.dates {
+  gap: 6px;
+}
+.dates .ant-select {
+  width: 102px;
+}
+.dates span,
+small,
+p,
+.hint,
+th,
+.stats span,
+.qa span,
+.stage span:last-child {
+  color: #586880;
+}
+small,
+.hint {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+section {
+  border-radius: 10px;
+  padding: 22px 24px;
+  min-width: 0;
+}
+.stats,
+.top,
+.bottom,
+.stage {
+  display: grid;
+  gap: 18px;
+}
+.stats {
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0;
+  padding: 18px 0;
+}
+.stats > div {
+  padding-left: clamp(10px, 1.6vw, 24px);
+  border-right: 1px solid #edf0f5;
+}
+.stats > div:last-child {
+  border: 0;
+}
+.stats b,
+.qa b {
+  display: block;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+  font-size: 26px;
+  margin: 6px 0;
+}
+.stats small {
+  font-size: 12px;
+}
+.top,
+.bottom {
+  margin: 18px 0;
+  grid-template-columns: 1.12fr 1fr;
+}
+.bottom {
+  grid-template-columns: 1.2fr 1.12fr 1fr;
+  margin-bottom: 32px;
+}
+.funnel {
+  display: flex;
+  flex-direction: column;
+}
+.stage {
+  grid-template-columns: 96px 1fr 56px 58px;
+  align-items: center;
+  text-align: right;
+  flex: 1;
+  min-height: 43px;
+}
+.stage span:first-child {
+  text-align: left;
+}
+.stage > div,
+.stage > div div {
+  height: 17px;
+  border-radius: 5px;
+  background: #eff3f9;
+}
+.hint {
+  margin: -6px 0 5px;
+}
+svg {
+  display: block;
+  width: 100%;
+  font:
+    12px "Segoe UI",
+    Arial;
+  fill: #63758c;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 14px;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 10px 5px;
+  border-bottom: 1px solid #edf0f5;
+}
+th:first-child,
+td:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+th {
+  font-weight: 500;
+  font-size: 13px;
+}
+tr:last-child td {
+  border: 0;
+}
+.qa b {
+  font-size: 22px;
+  color: #19283d;
+}
+.qa {
+  margin: 8px 0 0;
+  justify-content: start;
+  gap: 40px;
+}
+pre {
+  background: #f6f8fc;
+  line-height: 1.6;
+  padding: 16px;
+  border-radius: 8px;
+}
+.scroll,
+pre {
+  overflow: auto;
+}
+@media (max-width: 1150px) {
+  main,
+  nav {
+    padding: 0 20px;
+  }
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 20px;
+  }
+  .bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stage {
+    gap: 7px;
+  }
+  .row {
+    gap: 8px;
+  }
+}
+@media (max-width: 890px) {
+  .top,
+  .bottom {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    gap: 9px;
+    flex-wrap: wrap;
+    padding: 10px 16px;
+  }
+  .brand {
+    margin-right: auto;
+  }
+  nav button {
+    order: 3;
+    height: 36px;
+    font-size: 14px;
+  }
+  .dot {
+    display: none;
+  }
+  nav:before {
+    content: "";
+    flex-basis: 100%;
+    order: 2;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  section {
+    padding: 18px;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stage {
+    grid-template-columns: 79px 1fr 41px 48px;
+    font-size: 13px;
+  }
+  .stats b {
+    font-size: 22px;
+  }
+  main {
+    padding: 0 14px;
+  }
+  .heading {
+    margin-top: 20px;
+  }
+  .row > .ant-select {
+    width: 136px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  small {
+    font-size: 12px;
+  }
+}

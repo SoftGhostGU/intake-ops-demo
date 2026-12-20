@@ -1,0 +1,6 @@
+fastapi==0.115.14
+uvicorn==0.34.3
+pg8000==1.31.2
+PyJWT==2.10.1
+redis==5.2.1
+pytest==8.4.1
